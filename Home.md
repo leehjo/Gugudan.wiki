@@ -1,6 +1,13 @@
 ## 2,3단 출력
 구구단
 
+* 입력부
+import java.util.Scanner;
+```
+		System.out.println("구구단 출력할 단은 ? : ");
+		Scanner scanner = new Scanner(System.in);
+		int num = scanner.nextInt();
+```
 >소스정리
 ```
 import java.util.Scanner;
